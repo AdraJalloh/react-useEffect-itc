@@ -59,7 +59,7 @@ function App() {
       ))}
 
       {users.map((user) => (
-        <div key={user.id} className="p-6 mb-6 bg-teal-500">
+        <div key={user.id} className="p-6 mb-6 bg-cyan-800">
           <h3 className="text-2xl text-white">{user.name}</h3>
           <p className="text-slate-200">{user.email}</p>
           <p className="text-slate-200">{user.phone}</p>
